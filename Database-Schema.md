@@ -31,46 +31,29 @@
 | id          | integer      | not null, primary key |
 | name        | string(50)   | not null, unique      |
 | secret      | integer      | not null              |
-| url         | string       |                       |
 | collaborators | integer    |                       |
-| user_id      | integer    |      not null          |
+| user_id      | integer    |      not null, foreign key         |
+
+* `user_id` references `Users` table
 
 
-
-# PinsOnBoards
+# Pin_Boards
 
 | column name | data type    | details               |
 |-------------|--------------|-----------------------|
 | id          | integer      | not null, primary key |
 | pin_id      | integer      | not null              |
-| board_id    | integer      | not null              |
+| board_id    | integer      | not null        |
 
 
-# Reviews
-
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| content     | text      |                       |
-| rating      | integer   | not null              |
-| user_id     | integer   | not null, foreign key |
-| product_id  | integer   | not null, foreign key |
-| created_at  | date      | not null              |
-| updated_at  | date      | not null              |
-| url         | string    |                       |
-
-* `product_id` references `Products` table
-* `user_id` references `Users` table
-
-# Purchases
+# Follows
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| user_id     | integer   | not null, foreign key |
-| product_id  | integer   | not null, foreign key |
-| purchase_date| date     | not null              |
-| quantity    | integer   | not null              |
+| follower_id | integer   | not null, foreign key |
+| followed_id | integer   | not null, foreign key |
 
-* `product_id` references `Products` table
-* `user_id` references `Users` table
+* `follower_id` references `Users` table
+* `followed_id` references `Users` table
+
