@@ -31,7 +31,6 @@
 | id          | integer      | not null, primary key |
 | name        | string(50)   | not null, unique      |
 | secret      | integer      | not null              |
-| collaborators | integer    |                       |
 | user_id      | integer    |      not null, foreign key         |
 
 * `user_id` references `Users` table
