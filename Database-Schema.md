@@ -41,9 +41,11 @@
 | column name | data type    | details               |
 |-------------|--------------|-----------------------|
 | id          | integer      | not null, primary key |
-| pin_id      | integer      | not null           |
-| board_id    | integer      | not null      |
+| pin_id      | integer      | not null, foreign key          |
+| board_id    | integer      | not null, foreign key      |
 
+* `pin_id` references `Pins` table
+* `board_id` references `Boards` table
 
 # Follows
 
