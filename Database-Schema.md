@@ -41,8 +41,8 @@
 | column name | data type    | details               |
 |-------------|--------------|-----------------------|
 | id          | integer      | not null, primary key |
-| pin_id      | integer      | not null              |
-| board_id    | integer      | not null        |
+| pin_id      | integer      | not null, unique              |
+| board_id    | integer      | not null, unique      |
 
 
 # Follows
