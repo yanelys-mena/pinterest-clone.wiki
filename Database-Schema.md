@@ -8,6 +8,8 @@
 | bio             | text      |                       |
 | website         | string(100)    |                   |
 | hashed_password | string    | not null              |
+| created_at | datetime    | not null              |
+| updated_at | datetime    | not null              |
 
 
 # Pins
@@ -20,6 +22,8 @@
 | image           | string(800)  | not null              |
 | link            | string(800)  |                       |
 | user_id         | integer      | not null, foreign key |
+| created_at | datetime    | not null              |
+| updated_at | datetime    | not null              |
 
 * `user_id` references `Users` table
 
@@ -32,6 +36,8 @@
 | name        | string(50)   | not null, unique      |
 | secret      | integer      | not null              |
 | user_id      | integer    |      not null, foreign key         |
+| created_at | datetime    | not null              |
+| updated_at | datetime    | not null              |
 
 * `user_id` references `Users` table
 
@@ -43,6 +49,8 @@
 | id          | integer      | not null, primary key |
 | pin_id      | integer      | not null, foreign key          |
 | board_id    | integer      | not null, foreign key      |
+| created_at | datetime    | not null              |
+| updated_at | datetime    | not null              |
 
 * `pin_id` references `Pins` table
 * `board_id` references `Boards` table
@@ -54,6 +62,8 @@
 | id          | integer   | not null, primary key |
 | follower_id | integer   | not null, foreign key |
 | followed_id | integer   | not null, foreign key |
+| created_at | datetime    | not null              |
+| updated_at | datetime    | not null              |
 
 * `follower_id` references `Users` table
 * `followed_id` references `Users` table
@@ -68,6 +78,8 @@
 | content     | text   | not null |
 | pin_id | integer   | not null, foreign key |
 | user_id | integer   | not null, foreign key |
+| created_at | datetime    | not null              |
+| updated_at | datetime    | not null              |
 
 * `pin_id` references `Users` table
 * `user_id` references `Pins` table
