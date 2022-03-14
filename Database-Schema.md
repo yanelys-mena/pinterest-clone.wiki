@@ -22,31 +22,27 @@
 * `user_id` references `Users` table
 
 
-# ProductTypes
+# Boards
 
 | column name | data type    | details               |
 |-------------|--------------|-----------------------|
 | id          | integer      | not null, primary key |
-| title       | string       | not null, unique      |
+| name        | string(50)   | not null, unique      |
+| secret      | integer      | not null              |
 | url         | string       |                       |
+| collaborators | integer    |                       |
+| user_id      | integer    |      not null          |
 
-# Images
 
-| column name | data type    | details               |
-|-------------|--------------|-----------------------|
-| id          | integer      | not null, primary key |
-| product_id  | integer      | not null, foreign key |
-| url         | string       | not null              |
 
-* `product_id` references `Products` table
-
-# PetTypes
+# PinsOnBoards
 
 | column name | data type    | details               |
 |-------------|--------------|-----------------------|
 | id          | integer      | not null, primary key |
-| title        | string       | not null, unique      |
-| icon        | string       |                       |
+| pin_id      | integer      | not null              |
+| board_id    | integer      | not null              |
+
 
 # Reviews
 
