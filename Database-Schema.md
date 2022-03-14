@@ -3,11 +3,11 @@
 | column name     | data type | details               |
 |-----------------|-----------|-----------------------|
 | id              | integer   | not null, primary key |
-| username        | string    | not null, unique      |
-| email           | string    | not null, unique      |
+| username        | string(35)    | not null, unique      |
+| email           | string(255)    | not null, unique      |
 | bio             | text      |                       |
 | website         | string(100)    |                   |
-| hashed_password | string    | not null              |
+| hashed_password | string(255)    | not null              |
 | created_at | datetime    | not null              |
 | updated_at | datetime    | not null              |
 
