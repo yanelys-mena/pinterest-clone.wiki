@@ -57,3 +57,17 @@
 * `follower_id` references `Users` table
 * `followed_id` references `Users` table
 
+
+
+# Comments
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| content     | text   | not null |
+| pin_id | integer   | not null, foreign key |
+| user_id | integer   | not null, foreign key |
+
+* `pin_id` references `Users` table
+* `user_id` references `Pins` table
+
