@@ -8,4 +8,4 @@
 ![store (3)](https://user-images.githubusercontent.com/88916829/158432329-cdec6c74-1ed0-4e2c-8807-64a4ac94c852.jpg)
 
 # Pins by Board Id
-![store (5)](https://user-images.githubusercontent.com/88916829/158435376-d5392dee-eb4d-435d-ac2a-4abc429a8f0f.jpg)
+![store (6)](https://user-images.githubusercontent.com/88916829/158435541-d26c0c03-c0cb-4bdf-8944-ca4775e7f4a8.jpg)
