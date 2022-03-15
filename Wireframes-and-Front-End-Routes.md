@@ -18,7 +18,7 @@
 ![Homepage copy (Alternate 892x)](https://user-images.githubusercontent.com/88916829/158290292-f9025a9e-8f04-47ef-90f0-380d198c3fc7.png)
 
 ## View Pin - '/pins/:pin_id'
-![Screen Shot 2022-03-14 at 10 26 52 PM](https://user-images.githubusercontent.com/88916829/158293650-3f4eacef-597a-4212-a690-d26fbbd81457.png)
+![Screen Shot 2022-03-14 at 10 31 56 PM](https://user-images.githubusercontent.com/88916829/158294216-cffaed27-7fde-46f4-b9a2-81ca95e56d65.png)
 
 
 ## Board Page '/users/:user_id/boards/:board_id
