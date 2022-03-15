@@ -45,7 +45,7 @@
 * `user_id` references `Users` table
 
 
-# Pin_Boards
+# Pins_Boards
 
 | column name | data type    | details               |
 |-------------|--------------|-----------------------|
