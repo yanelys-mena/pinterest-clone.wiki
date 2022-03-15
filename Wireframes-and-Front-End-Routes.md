@@ -11,7 +11,7 @@
 ## Search Results '/search-results/%search%query%here'
 ![Search Results Page (Alternate 892x)](https://user-images.githubusercontent.com/88916829/158290298-39c8da7a-e674-47c3-8782-1763475564a0.png)
 
-## Create a Board (Modal) - accessible via every pin on any page where a pin is present
+## Create a Board (Modal) - accessible via every pin on any page where a pin exists
 ![Homepage copy (Alternate 892x)](https://user-images.githubusercontent.com/88916829/158290292-f9025a9e-8f04-47ef-90f0-380d198c3fc7.png)
 
 ## View Pin - '/pins/:pin_id'
