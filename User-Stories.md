@@ -14,7 +14,7 @@ As a logged in user:
 As a logged in user:
 * C: I want to create a board with a name and specify if it is a secret board.
 * R: I want to be able to view my own boards on my 'Saved' page and click to see the pins saved to that board.
-* U: I want to be able to update the name of my board.
+* U: I want to be able to update the name of my board as well as set the board to public or private via the 'secret' option.
 * D: I want to be able to delete my board even if it has pins saved to it.
 
  
