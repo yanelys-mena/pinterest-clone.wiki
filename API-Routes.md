@@ -19,13 +19,13 @@
   * `GET /api/boards/`
 
 * Create a Board.
-  * `GET /api/boards/`
+  * `POST /api/boards/`
 
 * Edit a Board.
-  * `GET /api/boards/:id`
+  * `PUT /api/boards/:id`
 
 * Delete a Board.
-  * `GET /api/boards/:id`
+  * `DELETE /api/boards/:id`
 
 
 ## Pins
@@ -33,13 +33,13 @@
   * `GET /api/pins/`
 
 * Create a Pin.
-  * `GET /api/pins/`
+  * `POST /api/pins/`
 
 * Edit a Pin.
-  * `GET /api/pins/:id`
+  * `PUT /api/pins/:id`
 
 * Delete a Pin.
-  * `GET /api/pins/:id`
+  * `DELETE /api/pins/:id`
 
 
 
@@ -48,10 +48,18 @@
   * `GET /api/comments/`
 
 * Create a comment.
-  * `GET /api/comments/`
+  * `POST /api/comments/`
 
 * Edit a comment.
-  * `GET /api/comments/:id`
+  * `PUT /api/comments/:id`
 
 * Delete a comment.
-  * `GET /api/comments/:id`
+  * `DELETE /api/comments/:id`
+
+
+## Follows
+* Follow a user.
+  * `POST /api/users/:user_id/follow`
+
+* Unfollow a user.
+  * `DELETE /api/users/:user_id/unfollow`
