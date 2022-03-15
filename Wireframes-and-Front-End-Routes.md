@@ -24,8 +24,6 @@ PDF Download: https://drive.google.com/file/d/1yOoIyq-47AeXwoW9EptDYbTeWhPSl8WA/
 ![User Boards copy (Alternate 892x)](https://user-images.githubusercontent.com/88916829/158290303-f5cd6034-b854-4d86-b2ae-95efc1cab3e6.png)
 
 
-## All Pins in a specific user Board '/boards/:board_id'
-
 
 
 
