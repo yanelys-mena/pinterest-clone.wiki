@@ -8,15 +8,21 @@ PDF Download: https://drive.google.com/file/d/1yOoIyq-47AeXwoW9EptDYbTeWhPSl8WA/
 ## Homepage for logged in user '/' 
 ![Homepage (Alternate 892x)](https://user-images.githubusercontent.com/88916829/158290289-f7652bf5-6555-4d23-aeb0-11fe44f7950e.png)
 
+## Create a Board (Modal) on Homepage
 ![Homepage copy (Alternate 892x)](https://user-images.githubusercontent.com/88916829/158290292-f9025a9e-8f04-47ef-90f0-380d198c3fc7.png)
 
+## Search Results '/search-results/%search%query%here'
 ![Search Results Page (Alternate 892x)](https://user-images.githubusercontent.com/88916829/158290298-39c8da7a-e674-47c3-8782-1763475564a0.png)
+
+
+## All user Boards in Profile '/user/:user_id'
 ![User Boards (Alternate 892x)](https://user-images.githubusercontent.com/88916829/158290301-7f36341c-f88c-433d-ac27-381c114dd98d.png)
-![User Boards copy (Alternate 892x)](https://user-images.githubusercontent.com/88916829/158290303-f5cd6034-b854-4d86-b2ae-95efc1cab3e6.png)
+
+## All User Pins in Profile
 ![User Boards copy 2 (Alternate 892x)](https://user-images.githubusercontent.com/88916829/158290307-2eafe57c-5f87-4df6-9439-be6e7514df9b.png)
-## All user Boards and Profile '/user/:user_id'
 
 ## All Pins in a specific user Board '/boards/:board_id'
+![User Boards copy (Alternate 892x)](https://user-images.githubusercontent.com/88916829/158290303-f5cd6034-b854-4d86-b2ae-95efc1cab3e6.png)
 
 
 
