@@ -8,16 +8,17 @@
 
 
 ## Homepage for logged in user '/' 
-![Homepage (Alternate 892x)](https://user-images.githubusercontent.com/88916829/158290289-f7652bf5-6555-4d23-aeb0-11fe44f7950e.png)
+![Screen Shot 2022-03-14 at 10 27 14 PM](https://user-images.githubusercontent.com/88916829/158293691-6ea2b2f8-2c25-4ec4-b636-77ec8031517e.png)
 
 ## Search Results '/search-results/%search%query%here'
-![Search Results Page (Alternate 892x)](https://user-images.githubusercontent.com/88916829/158290298-39c8da7a-e674-47c3-8782-1763475564a0.png)
+![Screen Shot 2022-03-14 at 10 27 47 PM](https://user-images.githubusercontent.com/88916829/158293751-73f7bc2d-b005-4b9c-9e1a-050ae3eb024e.png)
 
 ## Create a Board (Modal) - accessible via every pin on any page where a pin exists
 ![Homepage copy (Alternate 892x)](https://user-images.githubusercontent.com/88916829/158290292-f9025a9e-8f04-47ef-90f0-380d198c3fc7.png)
 
 ## View Pin - '/pins/:pin_id'
-![Screen Shot 2022-03-14 at 10 14 08 PM](https://user-images.githubusercontent.com/88916829/158292313-ef34b95e-f868-4d2e-a541-72daf5c374d8.png)
+![Screen Shot 2022-03-14 at 10 26 52 PM](https://user-images.githubusercontent.com/88916829/158293650-3f4eacef-597a-4212-a690-d26fbbd81457.png)
+
 
 ## Board Page '/users/:user_id/boards/:board_id
 ![User Boards copy 2 (Alternate 892x)](https://user-images.githubusercontent.com/88916829/158290307-2eafe57c-5f87-4df6-9439-be6e7514df9b.png)
