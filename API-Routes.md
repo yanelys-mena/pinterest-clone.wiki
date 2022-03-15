@@ -1,7 +1,6 @@
 # API Routes
 
 ## Auth
- ## Authenticates a user.
     * GET /api/auth/
 - Authenticates a user.
 
