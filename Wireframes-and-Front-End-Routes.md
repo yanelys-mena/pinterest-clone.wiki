@@ -1,4 +1,4 @@
-[Download Wireframe PDF](https://drive.google.com/file/d/1yOoIyq-47AeXwoW9EptDYbTeWhPSl8WA/view?usp=sharing)
+[Download Wireframe PDF](https://drive.google.com/file/d/16Fz5kmnEsLUVro5drOH5p-rg8BhDoYt1/view?usp=sharing)
 
 ## Landing Page for logged out user '/'
 ![Landing Page - Log In (Alternate 892x)](https://user-images.githubusercontent.com/88916829/158290293-98d994b9-f733-46c3-a5b3-e11efe11c6a1.png)
@@ -13,6 +13,9 @@
 
 ## Create a Board (Modal) - accessible via every pin on any page where a pin is present
 ![Homepage copy (Alternate 892x)](https://user-images.githubusercontent.com/88916829/158290292-f9025a9e-8f04-47ef-90f0-380d198c3fc7.png)
+
+## View Pin - '/pins/:pin_id'
+![Screen Shot 2022-03-14 at 10 10 21 PM](https://user-images.githubusercontent.com/88916829/158291948-4dc9edc6-84be-494a-ad00-2a6e98e4302b.png)
 
 ## Board Page '/users/:user_id/boards/:board_id
 ![User Boards copy 2 (Alternate 892x)](https://user-images.githubusercontent.com/88916829/158290307-2eafe57c-5f87-4df6-9439-be6e7514df9b.png)
