@@ -1,5 +1,14 @@
 # API Routes
 
-## Users
- ### A logged in user can add/update/delete a review to a recipe with visible confirmation without causing a refresh/redirect
-    * POST /reviews/:id
+## Auth
+ ### Authenticates a user.
+    * GET /api/auth/
+
+ ### Logs a user in.
+    * GET /api/auth/login
+
+ ###  Logs a user out.
+    * GET /api/auth/signup
+
+ ###  Creates a new user and logs them in.
+    * POST /api/auth/signup
