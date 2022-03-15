@@ -44,7 +44,7 @@
 
 
 ## Comments
-* Get all pins comments.
+* Get all comments.
   * `GET /api/comments/`
 
 * Create a comment.
