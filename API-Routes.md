@@ -3,6 +3,7 @@
 ## Auth
  ## Authenticates a user.
     * GET /api/auth/
+- Authenticates a user.
 
  ### Logs a user in.
     * GET /api/auth/login
