@@ -6,3 +6,6 @@
 
 # Boards by User Id
 ![store (3)](https://user-images.githubusercontent.com/88916829/158432329-cdec6c74-1ed0-4e2c-8807-64a4ac94c852.jpg)
+
+# Pins by Board Id
+![store (5)](https://user-images.githubusercontent.com/88916829/158435376-d5392dee-eb4d-435d-ac2a-4abc429a8f0f.jpg)
