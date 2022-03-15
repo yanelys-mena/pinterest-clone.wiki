@@ -13,7 +13,8 @@
 ## Search Results '/search-results/%search%query%here'
 ![Screen Shot 2022-03-14 at 10 27 47 PM](https://user-images.githubusercontent.com/88916829/158293751-73f7bc2d-b005-4b9c-9e1a-050ae3eb024e.png)
 
-## Create a Board (Modal) - accessible via every pin on any page where a pin exists
+## Create a Board (Modal) 
+* - accessible via every pin on any page where a pin exists
 ![Homepage copy (Alternate 892x)](https://user-images.githubusercontent.com/88916829/158290292-f9025a9e-8f04-47ef-90f0-380d198c3fc7.png)
 
 ## View Pin - '/pins/:pin_id'
@@ -29,7 +30,8 @@
 ## All User created Pins '/users/:user_id/pins'
 ![User Boards copy (Alternate 892x)](https://user-images.githubusercontent.com/88916829/158290303-f5cd6034-b854-4d86-b2ae-95efc1cab3e6.png)
 
-## Create a Pin Modal accessible site wide except on 'board/:board_id' page
+## Create a Pin Modal 
+* accessible site wide except on 'board/:board_id' page
 ![Screen Shot 2022-03-14 at 10 19 11 PM](https://user-images.githubusercontent.com/88916829/158292839-d9fad9a9-3a0b-4162-ac9a-c770910e954a.png)
 
 ## Modals 
