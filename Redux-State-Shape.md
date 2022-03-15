@@ -5,4 +5,4 @@
 ![pins shape](https://user-images.githubusercontent.com/88916829/158427919-f24e0c26-68c1-4b7a-b037-d77a1994ca7a.jpg)
 
 # Boards by User Id
-![store (2)](https://user-images.githubusercontent.com/88916829/158431496-b4a35664-0b75-4048-9097-6c9808442573.jpg)
+![store (3)](https://user-images.githubusercontent.com/88916829/158432329-cdec6c74-1ed0-4e2c-8807-64a4ac94c852.jpg)
