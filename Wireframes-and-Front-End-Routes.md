@@ -1,7 +1,9 @@
 [Download Wireframe PDF](https://drive.google.com/file/d/16Fz5kmnEsLUVro5drOH5p-rg8BhDoYt1/view?usp=sharing)
 
-## Landing Page for logged out user '/'
+## Landing Page '/' with Log in Modal
 ![Landing Page - Log In (Alternate 892x)](https://user-images.githubusercontent.com/88916829/158290293-98d994b9-f733-46c3-a5b3-e11efe11c6a1.png)
+
+## Landing Page '/' with Sign up Modal
 ![Landing Page - Sign Up (Alternate 892x)](https://user-images.githubusercontent.com/88916829/158290296-143ebf57-5f9c-4d90-a361-cc70cf36e179.png)
 
 
