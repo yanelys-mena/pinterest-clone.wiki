@@ -1,4 +1,5 @@
-# Landing Page with user Sign In/Sign Up Modal
+# Landing Page with User Sign In/Sign Up Modal
+
 
 # Homepage
 
