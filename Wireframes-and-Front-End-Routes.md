@@ -28,7 +28,7 @@
 ## All User created Pins '/users/:user_id/pins'
 ![User Boards copy (Alternate 892x)](https://user-images.githubusercontent.com/88916829/158290303-f5cd6034-b854-4d86-b2ae-95efc1cab3e6.png)
 
-## Create a Pin Modal accessible via most pages except 'board/:board_id' page
+## Create a Pin Modal accessible site wide except on 'board/:board_id' page
 ![Screen Shot 2022-03-14 at 10 19 11 PM](https://user-images.githubusercontent.com/88916829/158292839-d9fad9a9-3a0b-4162-ac9a-c770910e954a.png)
 
 ## Modals 
