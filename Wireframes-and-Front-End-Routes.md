@@ -1,4 +1,4 @@
-PDF Download: https://drive.google.com/file/d/1yOoIyq-47AeXwoW9EptDYbTeWhPSl8WA/view?usp=sharing
+[Download Wireframe PDF](https://drive.google.com/file/d/1yOoIyq-47AeXwoW9EptDYbTeWhPSl8WA/view?usp=sharing)
 
 ## Landing Page for logged out user '/'
 ![Landing Page - Log In (Alternate 892x)](https://user-images.githubusercontent.com/88916829/158290293-98d994b9-f733-46c3-a5b3-e11efe11c6a1.png)
