@@ -1,3 +1,5 @@
+* page will be updated periodically to match any adjustments
+
 # Current User 
 ![store (4)](https://user-images.githubusercontent.com/88916829/158432734-a551cf65-684b-4ef0-8cfb-651e580b818c.jpg)
 
