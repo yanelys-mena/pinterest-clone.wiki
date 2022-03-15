@@ -11,16 +11,16 @@ PDF Download: https://drive.google.com/file/d/1yOoIyq-47AeXwoW9EptDYbTeWhPSl8WA/
 ## Search Results '/search-results/%search%query%here'
 ![Search Results Page (Alternate 892x)](https://user-images.githubusercontent.com/88916829/158290298-39c8da7a-e674-47c3-8782-1763475564a0.png)
 
-## Create a Board (Modal) - accessible on every pin on any page where the pin is present
+## Create a Board (Modal) - accessible via every pin on any page where a pin is present
 ![Homepage copy (Alternate 892x)](https://user-images.githubusercontent.com/88916829/158290292-f9025a9e-8f04-47ef-90f0-380d198c3fc7.png)
 
 ## Board Page '/users/:user_id/boards/:board_id
 ![User Boards copy 2 (Alternate 892x)](https://user-images.githubusercontent.com/88916829/158290307-2eafe57c-5f87-4df6-9439-be6e7514df9b.png)
 
-## All user Boards in Profile '/user/:user_id'
+## All user Boards in Profile '/users/:user_id/boards'
 ![User Boards (Alternate 892x)](https://user-images.githubusercontent.com/88916829/158290301-7f36341c-f88c-433d-ac27-381c114dd98d.png)
 
-## All User Pins in Profile
+## All User created Pins '/users/:user_id/pins'
 ![User Boards copy (Alternate 892x)](https://user-images.githubusercontent.com/88916829/158290303-f5cd6034-b854-4d86-b2ae-95efc1cab3e6.png)
 
 
