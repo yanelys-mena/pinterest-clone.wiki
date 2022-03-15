@@ -32,7 +32,7 @@
 
 ## Create a Pin Modal 
 * accessible site wide except on 'board/:board_id' page
-![Screen Shot 2022-03-14 at 10 19 11 PM](https://user-images.githubusercontent.com/88916829/158292839-d9fad9a9-3a0b-4162-ac9a-c770910e954a.png)
+![Screen Shot 2022-03-14 at 10 33 57 PM](https://user-images.githubusercontent.com/88916829/158294410-1937b216-28f0-439e-aa87-ea83ca5f5365.png)
 
 ## Modals 
 * Create a Pin
