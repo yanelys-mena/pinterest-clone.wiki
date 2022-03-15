@@ -14,7 +14,7 @@
 ![Screen Shot 2022-03-14 at 10 27 47 PM](https://user-images.githubusercontent.com/88916829/158293751-73f7bc2d-b005-4b9c-9e1a-050ae3eb024e.png)
 
 ## Create a Board (Modal) 
-* - accessible via every pin on any page where a pin exists
+* accessible via every pin on any page where a pin exists
 ![Homepage copy (Alternate 892x)](https://user-images.githubusercontent.com/88916829/158290292-f9025a9e-8f04-47ef-90f0-380d198c3fc7.png)
 
 ## View Pin - '/pins/:pin_id'
