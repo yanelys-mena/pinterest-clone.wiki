@@ -1,4 +1,4 @@
-![DBSCHEMA](https://user-images.githubusercontent.com/88916829/158278729-e847aa05-6d07-434c-8b26-1a402dddbc15.png)
+![Screen Shot 2022-03-15 at 11 05 51 AM](https://user-images.githubusercontent.com/88916829/158408032-8917ce67-a454-4f5c-9009-5f4eee4be214.png)
 
 # Users
 
