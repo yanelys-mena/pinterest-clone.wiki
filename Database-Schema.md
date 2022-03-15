@@ -7,6 +7,7 @@
 | id              | integer   | not null, primary key |
 | username        | string(35)    | not null, unique      |
 | email           | string(255)    | not null, unique      |
+| photo             | string(255)      |                       |
 | bio             | text      |                       |
 | website         | string(255)    |                   |
 | hashed_password | string(255)    | not null              |
