@@ -10,7 +10,7 @@
 * Pins are edited and deleted in the users "Created" section of their profile.
 * Once a pin is created, the image can not be changed. The title, description, and website link are editable.
 
-## 3. Boards - Full CRUD
+## 3. Boards - CRUD
 * Logged in users can create, view, update, and delete their own board (board name).
 * Boards are updated on the users "Saved" section on their profile. 
 
