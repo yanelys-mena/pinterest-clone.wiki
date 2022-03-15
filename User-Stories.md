@@ -23,3 +23,12 @@ As a logged in user:
 * C: I want to add a pin to my board
 * D: I want to be able to delete/remove a pin from my board.
 * R: If I delete my own pin from my board, I expect that my pin will not be deleted. Instead, I will have access to it on the 'Created' section of my profile where I can assign it to a new board at a later time.
+
+
+
+# Comments
+As a logged in user:
+* C: I want to be able to create a comment on any pin, including my own pins. I can add multiple comments on any pin. 
+* R: I want to be able to view my own comments and other users comments on any pin.
+* U: I want to be able to edit my own comments.
+* D: I want to be able to delete my own comments.
