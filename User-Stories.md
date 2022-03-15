@@ -12,7 +12,7 @@ As a logged in user:
 
 # Boards
 As a logged in user:
-* C: I want to create a board with a name.
+* C: I want to create a board with a name and specify if it is a secret board.
 * R: I want to be able to view my own boards on my 'Saved' page and click to see the pins saved to that board.
 * U: I want to be able to update the name of my board.
 * D: I want to be able to delete my board even if it has pins saved to it.
@@ -32,3 +32,11 @@ As a logged in user:
 * R: I want to be able to view my own comments and other users comments on any pin.
 * U: I want to be able to edit my own comments.
 * D: I want to be able to delete my own comments.
+
+
+
+# Followers
+As a logged in user:
+* C: I want to be able to follow a user. 
+* R: I want to be able to view any other users profile and their public boards.
+* D: I want to be able to unfollow a user.
