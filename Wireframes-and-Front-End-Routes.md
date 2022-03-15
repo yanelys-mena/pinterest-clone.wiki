@@ -15,7 +15,7 @@
 ![Homepage copy (Alternate 892x)](https://user-images.githubusercontent.com/88916829/158290292-f9025a9e-8f04-47ef-90f0-380d198c3fc7.png)
 
 ## View Pin - '/pins/:pin_id'
-![Screen Shot 2022-03-14 at 10 10 21 PM](https://user-images.githubusercontent.com/88916829/158291948-4dc9edc6-84be-494a-ad00-2a6e98e4302b.png)
+![Screen Shot 2022-03-14 at 10 14 08 PM](https://user-images.githubusercontent.com/88916829/158292313-ef34b95e-f868-4d2e-a541-72daf5c374d8.png)
 
 ## Board Page '/users/:user_id/boards/:board_id
 ![User Boards copy 2 (Alternate 892x)](https://user-images.githubusercontent.com/88916829/158290307-2eafe57c-5f87-4df6-9439-be6e7514df9b.png)
