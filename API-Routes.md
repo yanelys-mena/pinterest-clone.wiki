@@ -14,3 +14,16 @@
   * `POST /api/auth/signup`
 
 
+## Boards
+* Get all user Boards.
+  * `GET /api/boards/`
+
+* Create a Board.
+  * `GET /api/boards/`
+
+* Edit a Board.
+  * `GET /api/boards/:id`
+
+* Delete a Board.
+  * `GET /api/boards/:id`
+
