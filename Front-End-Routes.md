@@ -1,4 +1,16 @@
-# Front End Routes
+# Landing Page with user Sign In/Sign Up Modal
 
-### Landing Page
+# Homepage
 
+# All User Boards and Profile
+
+# All Pins in a specific user Board
+
+# Pin Detail Modal 
+
+
+# Modals
+* Create a Pin
+* Create a Board
+* Sign In
+* Sign Up
