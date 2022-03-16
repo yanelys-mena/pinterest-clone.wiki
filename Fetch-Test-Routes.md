@@ -40,8 +40,9 @@ fetch('/api/pins/45', {
 # Boards
 
 ### GET ALL BOARDS BY USER
+```
 fetch('/api/boards/').then(res => res.json()).then(data => console.log(data));
-
+```
 
 ### NEW BOARD
 ```
@@ -103,10 +104,11 @@ fetch('/api/boards/pin-board/', {
 }).then(res => res.json()).then(data => console.log(data));
 ```
 
-testing 46 pin 
+
+### Testing cascade delete Pin 
 1. new pin successfully created X
-2. Associate it to a board
-3. Delete the pin and check if it still on baord
+2. Associate it to a board X
+3. Delete the pin and check if it still on board X
 
 
 
