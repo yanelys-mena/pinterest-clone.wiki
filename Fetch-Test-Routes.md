@@ -90,7 +90,7 @@ fetch('/api/boards/pin-board/', {
 }).then(res => res.json()).then(data => console.log(data));
 ```
 
-### DELETE PIN ON BOARD!
+### DELETE PIN ON BOARD
 ```
 fetch('/api/boards/pin-board/', {
     method: "DELETE",
