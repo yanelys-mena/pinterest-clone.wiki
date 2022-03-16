@@ -1,4 +1,6 @@
 # PIN
+### GET ALL PINS
+```
 const form = new FormData()
 form.append('title', 'testing')
 form.append('description', 'testing')
@@ -10,9 +12,10 @@ fetch('/api/pins/', {
     method: "POST",
     body: form
 }).then(res => res.json()).then(data => console.log(data));
+```
 
-
-NOTE UPDATE PIN!
+### UPDATE PIN
+```
 const form = new FormData()
 form.append('title', 'EDITED')
 form.append('description', 'EDITED')
@@ -24,6 +27,7 @@ fetch('/api/pins/45', {
     method: "PUT",
     body: form
 }).then(res => res.json()).then(data => console.log(data));
+```
 
 
 NOTE DELETE PIN!
