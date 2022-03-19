@@ -107,11 +107,11 @@ fetch('/api/boards/pin-board/', {
 ```
 
 
-### Testing cascade delete Pin 
-1. new pin successfully created X
-2. Associate it to a board X
-3. Delete the pin and check if it still on board X
-
+### Use Case - Testing Associations and Cascading Delete
+1. Create a new pin. 
+2. Add it to a board.
+3. Delete the pin.
+4. Confirm that the pin is no longer in the association table. 
 
 
 
