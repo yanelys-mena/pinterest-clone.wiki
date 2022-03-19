@@ -1,4 +1,4 @@
-Successful routes pre-coding testing
+* Workflow for this project consisted of full back end development before front end logic was built.
 
 # PIN
 ### GET ALL PINS
