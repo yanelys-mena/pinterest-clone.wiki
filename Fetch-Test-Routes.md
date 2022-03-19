@@ -111,7 +111,7 @@ fetch('/api/boards/pin-board/', {
 1. Create a new pin. 
 2. Add it to a board.
 3. Delete the pin.
-4. Confirm that the pin is no longer in the association table. 
+4. Confirm that the pin is no longer on the association table (pin is no longer pinned on board). 
 
 
 
