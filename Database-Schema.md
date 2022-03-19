@@ -1,11 +1,10 @@
-![Screen Shot 2022-03-15 at 11 05 51 AM](https://user-images.githubusercontent.com/88916829/158408032-8917ce67-a454-4f5c-9009-5f4eee4be214.png)
 
 # Users
 
 | column name     | data type | details               |
 |-----------------|-----------|-----------------------|
 | id              | integer   | not null, primary key |
-| username        | string(35)    | not null, unique      |
+| username        | string(30)    | not null, unique      |
 | email           | string(255)    | not null, unique      |
 | photo             | string(255)      |                       |
 | bio             | text      |                       |
