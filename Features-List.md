@@ -29,5 +29,8 @@
 
 # Bonus Features
 
-## 6. Search
+## 7. Search
 * Logged in users can type into a search bar to find pins (search includes title and description)
+
+## 7. User Settings
+* Logged in users can modify their profile photo, bio, and site.
