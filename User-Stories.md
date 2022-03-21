@@ -1,6 +1,6 @@
 # Users
 * C: As a new user, I would like to sign up to the site in an easy and user intuitive manner and be redirected to the homepage of the app.
-* R: As a logged in user, I would like to be able to sign in to utilize the site.
+* R: As a logged in user, I would like to be able to sign in to utilize the site and be redirected to the homepage.
 * U: As a logged in user, I would like to be able to update my bio and website link. (updating bio is still in development)
 
 # Pins
