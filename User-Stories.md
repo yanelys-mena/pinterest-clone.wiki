@@ -5,7 +5,7 @@
 
 # Pins
 As a logged in user:
-* C: I want to create a pin with an image, title, description(optional), and link(optional). This is accessed via a + button on the nav bar.
+* C: I want to create a pin with an image, title, description(optional), and link(optional). This is accessed via a "+" button on the nav bar.
 * R: I want to be able to view my own pins and other users pins on pages such as homepage, search results page (in development), my profile 'Saved' page and 'Created' pins page. The Saved page shows my boards, I can click to view pins on this board. The Created Tab shows all of the pins I have created. 
 * U: I want to be able to update the title, description, and website link of my pin by clicking, accessible on any pin that I own. Images can not be edited.
 * D: I want to be able to delete my pin. 
