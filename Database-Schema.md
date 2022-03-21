@@ -6,9 +6,9 @@
 | id              | integer   | not null, primary key |
 | username        | string(30)    | not null, unique      |
 | email           | string(255)    | not null, unique      |
-| photo             | string(255)      |                       |
+| photo (url)         | string(2000)      |                       |
 | bio             | text      |                       |
-| website         | string(255)    |                   |
+| website         | string(500)    |                   |
 | hashed_password | string(255)    | not null              |
 | created_at | datetime    | not null              |
 | updated_at | datetime    | not null              |
@@ -24,8 +24,6 @@
 | image           | string(800)  | not null              |
 | link            | string(800)  |                       |
 | user_id         | integer      | not null, foreign key |
-| created_at | datetime    | not null              |
-| updated_at | datetime    | not null              |
 
 * `user_id` references `Users` table
 
@@ -37,21 +35,17 @@
 | id          | integer      | not null, primary key |
 | name        | string(50)   | not null      |
 | user_id      | integer    |      not null, foreign key         |
-| created_at | datetime    | not null              |
-| updated_at | datetime    | not null              |
 
 * `user_id` references `Users` table
 
 
-# Pins_Boards
+# Pins_Boards Table
 
 | column name | data type    | details               |
 |-------------|--------------|-----------------------|
 | id          | integer      | not null, primary key |
 | pin_id      | integer      | not null, foreign key          |
 | board_id    | integer      | not null, foreign key      |
-| created_at | datetime    | not null              |
-| updated_at | datetime    | not null              |
 
 * `pin_id` references `Pins` table
 * `board_id` references `Boards` table
@@ -63,12 +57,9 @@
 | id          | integer   | not null, primary key |
 | follower_id | integer   | not null, foreign key |
 | followed_id | integer   | not null, foreign key |
-| created_at | datetime    | not null              |
-| updated_at | datetime    | not null              |
 
 * `follower_id` references `Users` table
 * `followed_id` references `Users` table
-
 
 
 # Comments
