@@ -6,7 +6,7 @@
 | id              | integer   | not null, primary key |
 | username        | string(30)    | not null, unique      |
 | email           | string(255)    | not null, unique      |
-| photo (url)         | string(2000)      |                       |
+| photo (url)         | string(255)      |                       |
 | bio             | text      |                       |
 | website         | string(500)    |                   |
 | hashed_password | string(255)    | not null              |
@@ -21,8 +21,8 @@
 | id              | integer      | not null, primary key |
 | title           | string(100)  | not null              |
 | description     | text(500)    |                       |
-| image           | string(800)  | not null              |
-| link            | string(800)  |                       |
+| image           | string(255)  | not null              |
+| link            | string(255)  |                       |
 | user_id         | integer      | not null, foreign key |
 
 * `user_id` references `Users` table
