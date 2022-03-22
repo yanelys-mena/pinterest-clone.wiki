@@ -7,7 +7,7 @@
 | username        | string(30)    | not null, unique      |
 | email           | string(255)    | not null, unique      |
 | photo (url)         | string(255)      |                       |
-| bio             | text      |                       |
+| bio             | text(500)      |                       |
 | website         | string(500)    |                   |
 | hashed_password | string(255)    | not null              |
 | created_at | datetime    | not null              |
