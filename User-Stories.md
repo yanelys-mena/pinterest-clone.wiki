@@ -14,15 +14,15 @@ As a logged in user:
 As a logged in user:
 * C: I want to create a board with a name.
 * R: I want to be able to view my own boards on my profile page 'Saved' section and click to see the pins saved to that board.
-* U: I want to be able to update the name of my board on the 'Saved' section of my profile, by clicking the edit icon visible when I hover over a board.
+* U: I want to be able to update the name of my board on the 'Saved' section of my profile, by clicking the edit icon, visible when I hover over a board.
 * D: I want to be able to delete my board even if it has pins saved to it. The pins will not be deleted from the app and I will still see my own pins on the "Created" section of my profile. 
 
  
 # Pinning to a Board
 As a logged in user:
-* C: I want to add a pin to my board
-* D: I want to be able to delete/remove a pin from my board.
-* R: If I delete my own pin from my board, I expect that my pin will not be deleted. Instead, I will have access to it on the 'Created' section of my profile where I can assign it to a new board at a later time.
+* C: I want to add a pin to my board. This can be done directly on the pin card drop down (available on hover). It can also be done on the Pin page. 
+* D: I want to be able to delete/remove a pin from my board. This is done on the Pin Page (ellipses left side button of pin detail).
+* R: If I remove my own pin from a board, I expect that my pin will not be deleted. Instead, I will have still have access to it on the 'Created' section of my profile where I can assign it to a new board at a later time.
 
 
 
