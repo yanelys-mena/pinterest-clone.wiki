@@ -25,6 +25,7 @@ As a logged in user:
 * R: If I remove my own pin from a board, I expect that my pin will not be deleted. Instead, I will have still have access to it on the 'Created' section of my profile where I can assign it to a new board at a later time.
 
 
+# The following features are in development and not available to test:
 
 # Comments
 As a logged in user:
