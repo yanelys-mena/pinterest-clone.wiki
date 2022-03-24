@@ -1,7 +1,7 @@
 # Users
 * C: As a new user, I would like to sign up to the site in an easy and user intuitive manner and be redirected to the homepage of the app.
 * R: As a logged in user, I would like to be able to sign in to utilize the site and be redirected to the homepage. I will have a profile page that has a Saved and Created section. The Saved section shows my boards and the Created section shows all my pins. 
-* U: As a logged in user, I would like to be able to update my bio and website link. (updating bio is still in development)
+* U: As a logged in user, I would like to be able to update my bio and website link. (updating profile is still in development)
 
 # Pins
 As a logged in user:
