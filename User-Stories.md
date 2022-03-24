@@ -20,8 +20,8 @@ As a logged in user:
  
 # Pinning to a Board
 As a logged in user:
-* C: I want to add a pin to my board. This can be done directly on the pin card drop down (available on hover). It can also be done on the Pin page. 
-* D: I want to be able to delete/remove a pin from my board. This is done on the Pin Page (ellipses left side button of pin detail).
+* C: I want to add a pin to my board. I can add one pin to several boards. This can be done directly on the pin card drop down (available on hover). It can also be done on the Pin page dropdown.
+* D: I want to be able to remove a pin from my board. This is done on the Pin Page (ellipses left side button of pin detail). If I am the owner of the pin, I can click on "See Boards" to remove the pin from multiple boards. 
 * R: If I remove my own pin from a board, I expect that my pin will not be deleted. Instead, I will have still have access to it on the 'Created' section of my profile where I can assign it to a new board at a later time.
 
 
