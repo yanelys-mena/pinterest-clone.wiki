@@ -1,4 +1,4 @@
-# MVP: Minimum to Pass
+# MVP: Minimum Viable Product
 
 ## 1. Users
 * Users can sign up, log in, and log out.
